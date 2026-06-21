@@ -142,10 +142,20 @@ https://www.kaggle.com/datasets/wordsforthewise/lending-club
 Visualizations include:
 
 * Loan Status Distribution
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/8b9ae08c-008c-4d9c-8ee2-ce462efc62d5" />
+
 * Income Distribution
+<img width="534" height="405" alt="image" src="https://github.com/user-attachments/assets/8729026a-f36a-42b2-a343-fe8a47b9f174" />
+
 * Loan Grade Distribution
+<img width="627" height="408" alt="image" src="https://github.com/user-attachments/assets/9e76e717-b217-44dd-a343-5a9c31a274ed" />
+
 * Correlation Heatmap
+<img width="769" height="549" alt="image" src="https://github.com/user-attachments/assets/e9da1e3e-142a-4169-ae8a-4b29f3f3439b" />
+
 * Risk Category Distribution
+<img width="519" height="388" alt="image" src="https://github.com/user-attachments/assets/7ada8296-11c4-405c-9d86-059182e5b8cb" />
+
 * Income vs Loan Amount Scatter Plot
 
 ### 5. Risk Analysis
@@ -192,6 +202,8 @@ Evaluation Metrics:
 
 * Accuracy Score
 * Confusion Matrix
+  <img width="475" height="392" alt="image" src="https://github.com/user-attachments/assets/6322a595-84fb-49ae-9385-0824a259c6dd" />
+
 
 ### 8. Dashboard Creation
 
@@ -202,6 +214,7 @@ Interactive dashboard developed using Plotly includes:
 * Default Comparison
 * Interest Rate Trends
 * Dynamic Filtering
+<img width="1847" height="451" alt="image" src="https://github.com/user-attachments/assets/3e7d41ff-741f-4bee-96b7-e585a7012094" />
 
 ---
 
